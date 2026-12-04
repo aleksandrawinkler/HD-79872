@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data and Figures</title>
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            background: linear-gradient(135deg, #d8e9ff, #e9def8 50%, #d5f2e8);
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #222;
+            line-height: 1.5;
+        }
+        main { background: rgba(255,255,255,0.94); padding: 28px; border-radius: 14px; }
+        nav { background: #e4eefb; padding: 16px; border-radius: 8px; }
+        nav ul { margin-bottom: 0; }
+        .table-container { overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        th { background-color: #e5e9ef; }
+        tbody tr:nth-child(even) { background-color: #f5f5f5; }
+        .figures {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+        figure { margin: 0; text-align: center; }
+        figure img { width: 100%; height: auto; display: block; border: 1px solid #ddd; box-sizing: border-box; border-radius: 6px; }
+        figure a:hover img { outline: 2px solid #245a91; }
+        figcaption { margin-top: 8px; }
+        a { color: #245a91; }
+        @media (max-width: 700px) {
+            .figures { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body id="top">
+    <main>
+    <h1>Additional Data and Figures for Winkler et al.</h1>
+    <p>Here are some literature data and additional figures. These are not critical to the paper itself, but may be of interest to readers.</p>
+
+    <nav aria-label="Table of contents">
+        <strong>Table of Contents</strong>
+        <ul>
+            <li><a href="#data">Data Table</a></li>
+            <li><a href="#figures">Figures</a>
+                <ul>
+                    <li><a href="#tcond">Condensation Temperature vs Abundance</a></li>
+                    <li><a href="#sini">Sin(i) Ranges</a></li>
+                    <li><a href="#mdwarfs">M Dwarf Comparison Sample</a></li>
+                    <!-- ><li><a href="#s_index">Activity Indicators</a></li> -->
+                    <li><a href="#erosita_screenshot">eROSITA Imaging</a></li>
+                    <li><a href="#scalemodel">Triple Scale Model</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <h2 id="data">Data for HD 79872 A and B </h2>
+    <!-- Replace the example column names and data below. -->
+    <div class="table-container">
+<table>
+    <!-- <caption>Data for HD 79872 A and B</caption> -->
+    <thead>
+        <tr>
+            <th>Quantity</th>
+            <th>Star A</th>
+            <th>Star B</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Gaia DR3 ID</td>
+            <td>687376019276147968</td>
+            <td>687376019276147584</td>
+        </tr>
+        <tr>
+            <td>RA</td>
+            <td>09 17 19.2129192048</td>
+            <td>09 17 19.4157879552</td>
+        </tr>
+        <tr>
+            <td>Dec</td>
+            <td>+23 39 09.787122000</td>
+            <td>+23 39 14.998912920</td>
+        </tr>
+        <tr>
+            <td>Parallax</td>
+            <td>13.3881</td>
+            <td>13.3801</td>
+        </tr>
+        <tr>
+            <td>&mu;<sub>&alpha;</sub>, &mu;<sub>&delta;</sub></td>
+            <td>&minus;48.115, &minus;65.520</td>
+            <td>&minus;46.0, &minus;66.9</td>
+        </tr>
+        <tr>
+            <td>RUWE</td>
+            <td>0.979</td>
+            <td>1.071</td>
+        </tr>
+        <tr>
+            <td>Gaia DR3 NSS?</td>
+            <td>No</td>
+            <td>No</td>
+        </tr>
+        <tr>
+            <td>Gaia DR4 NSS?</td>
+            <td>No</td>
+            <td>Yes<sup><a href="#tablenote-a" id="noteref-a">a</a></sup></td>
+        </tr>
+
+        <!-- Photometric data -->
+        <tr style="border-top: 2px solid #777;">
+            <td>GALEX FUV (unresolved)</td>
+            <td>18.501/2</td>
+            <td>18.501/2</td>
+        </tr>
+        <tr>
+            <td>GALEX NUV (unresolved)</td>
+            <td>14.411/2</td>
+            <td>14.411/2</td>
+        </tr>
+        <tr>
+            <td>B<sub>T</sub></td>
+            <td>8.426</td>
+            <td>8.786</td>
+        </tr>
+        <tr>
+            <td>G<sub>BP</sub></td>
+            <td>8.057872</td>
+            <td>8.387555</td>
+        </tr>
+        <tr>
+            <td>V<sub>T</sub></td>
+            <td>7.81</td>
+            <td>8.06</td>
+        </tr>
+        <tr>
+            <td>G</td>
+            <td>7.834613</td>
+            <td>8.140212</td>
+        </tr>
+        <tr>
+            <td>G<sub>RP</sub> (Gaia)</td>
+            <td>7.449935</td>
+            <td>7.727189</td>
+        </tr>
+        <tr>
+            <td>J (2MASS)</td>
+            <td>6.975</td>
+            <td>7.242</td>
+        </tr>
+        <tr>
+            <td>H (2MASS)</td>
+            <td>6.837</td>
+            <td>7.047</td>
+        </tr>
+        <tr>
+            <td>K<sub>s</sub> (2MASS)</td>
+            <td>6.778</td>
+            <td>6.972</td>
+        </tr>
+        <tr>
+            <td>W1 (AllWise)</td>
+            <td>6.602</td>
+            <td>7.164</td>
+        </tr>
+        <tr>
+            <td>W2 (AllWise)</td>
+            <td>6.715</td>
+            <td>7.078</td>
+        </tr>
+        <tr>
+            <td>W3 (AllWise)</td>
+            <td>6.799</td>
+            <td>7.094</td>
+        </tr>
+        <tr>
+            <td>W4 (AllWise)</td>
+            <td>6.659</td>
+            <td>6.801</td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- Table footnotes -->
+<div class="table-notes"
+     style="font-size: 0.85em; margin-top: 10px; line-height: 1.5;">
+    <p id="tablenote-a">
+        <sup><a href="#noteref-a">a</a></sup>
+        Single-Keplerian astrometric orbit (model K1A0) from
+        the <i>Gaia</i> DR4 astrometric exoplanet pipeline
+        (Sahlmann et al. 2026), listed in
+        <code>gaiadr4.nss_two_body_orbit</code> with solution
+        type <code>OrbitalAlternative</code>.
+        Solutions of this type passed intentionally loose
+        selection criteria designed to retain low
+        signal-to-noise candidates, and a significant
+        fraction are expected to be spurious
+        (Gaia Collaboration 2026).
+    </p>
+</div>    </div>
+
+    <p><a href="#top">Back to top</a></p>
+    <h2 id="figures">Figures</h2>
+    <!-- Each PNG is required. Matching PDFs are optional.
+         If a PDF exists, the script below adds a PDF link and makes
+         the image open the PDF instead of the PNG. -->
+    <div class="figures">
+        <figure id="tcond">
+            <a class="figure-link" href="figures/tcond.png" data-pdf="figures/tcond.pdf" target="_blank" rel="noopener">
+                <img src="figures/tcond.png" alt="Figure 5" loading="lazy">
+            </a>
+            <figcaption>Difference in Star A & B abundances versus element condensation temperature. The dashed line shows a linear fit to the refractory elements with T<sub>cond</sub> > 900 K.
+                <a href="figures/tcond.png" target="_blank" rel="noopener">PNG</a>
+            </figcaption>
+        </figure>
+        <figure id="sini">
+            <a class="figure-link" href="figures/sini.png" data-pdf="figures/sini.pdf" target="_blank" rel="noopener">
+                <img src="figures/sini.png" alt="Figure 4" loading="lazy">
+            </a>
+            <figcaption>Dependence of inferred sin <i>i</i> on assumed period and radius.
+                <a href="figures/sini.png" target="_blank" rel="noopener">PNG</a>
+            </figcaption>
+        </figure>
+        <figure id="mdwarfs">
+            <a class="figure-link" href="figures/mdwarfs.png" data-pdf="figures/mdwarfs.pdf" target="_blank" rel="noopener">
+                <img src="figures/mdwarfs.png" alt="Figure 2" loading="lazy">
+            </a>
+            <figcaption>M Dwarf comparison sample used to estimate Star C's temperature and surface gravity based on the orbital fit mass. From <a href="https://scixplorer.org/abs/2015ApJ...804...64M/abstract">Mann et al. (2015)</a>.
+                <a href="figures/mdwarfs.png" target="_blank" rel="noopener">PNG</a>
+            </figcaption>
+        </figure>
+        <!-- <figure id="s_index">
+            <a class="figure-link" href="figures/s_index.png" data-pdf="figures/s_index.pdf" target="_blank" rel="noopener">
+                <img src="figures/s_index.png" alt="Figure 3" loading="lazy">
+            </a>
+            <figcaption>Activity indicators for Stars A and B during the two primary epochs of spectroscopic observations.
+                <a href="figures/s_index.png" target="_blank" rel="noopener">PNG</a>
+            </figcaption>
+        --> 
+        </figure>
+        <figure id="erosita_screenshot">
+            <a class="figure-link" href="figures/erosita_screenshot.png" data-pdf="figures/erosita_screenshot.pdf" target="_blank" rel="noopener">
+                <img src="figures/erosita_screenshot.png" alt="Figure 6" loading="lazy">
+            </a>
+            <figcaption>Top left: eROSITA RGB; Top right: allWISE; Bottom left: DSS2; Bottom right: eROSITA 0.2-2.3 keV [band 024] (<a href="https://erosita.mpe.mpg.de/erodat/catalogue/source_view/DR2_Main/sm03_138066_020_ML00008_001_c030">URL</a>).
+                <a href="figures/erosita_screenshot.png" target="_blank" rel="noopener">PNG</a>
+            </figcaption>
+        </figure>
+        <figure id="scalemodel">
+            <a class="figure-link" href="figures/scale_model.png" data-pdf="figures/scale_model.pdf" target="_blank" rel="noopener">
+                <img src="figures/scale_model.png" alt="Figure 1" loading="lazy" style="max-height: 500px; width: auto; max-width: 100%; display: block; margin: 0 auto;">
+            </a>
+            <figcaption>Scale model of the triple system HD 79872 (relative separations, not stellar sizes).
+                <a href="figures/scale_model.png" target="_blank" rel="noopener">PNG</a>
+            </figcaption>
+        </figure>
+    </div>
+    <p><a href="#top">Back to top</a></p>
+    </main>
+    <script>
+        // Check for optional PDFs on the same GitHub Pages site.
+        document.querySelectorAll('.figure-link').forEach(async link => {
+            try {
+                const response = await fetch(link.dataset.pdf, { method: 'HEAD' });
+                if (!response.ok || !response.headers.get('content-type')?.includes('application/pdf')) return;
+                link.href = link.dataset.pdf;
+                const pdf = document.createElement('a');
+                pdf.href = link.dataset.pdf;
+                pdf.target = '_blank';
+                pdf.rel = 'noopener';
+                pdf.textContent = 'PDF';
+                link.parentElement.querySelector('figcaption').append(' | ', pdf);
+            } catch (error) {
+                // Keep the working PNG link if the PDF cannot be checked.
+            }
+        });
+    </script>
+</body>
+</html>
